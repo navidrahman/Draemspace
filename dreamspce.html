@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            background-color: lightgoldenrodyellow;
+        }
+        section{
+            width: 400px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: wheat;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        nav{
+            padding: 1px;
+            background-color: wheat;
+            position: sticky;
+            top: 0;
+        }
+        h2{
+            opacity: 0.8;
+        }
+        h1{
+            text-align: center;
+            margin-top: 1px;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+        }
+        label{
+            margin-top: 10px;
+        }
+        input, textarea{
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 100px;
+            margin-top: 5px;
+            font-family: inherit;
+        }
+        textarea{
+            resize: vertical;
+            min-height: 10px;
+        }
+        button{
+            margin-top: 10px;
+            padding: 10px;
+            border: none;
+            border-radius: 100px;
+            background-color: rgb(242, 201, 123);
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+        button:hover{
+            background-color: rgb(230, 175, 75);
+            color: white;
+        }
+
+    </style>
+</head>
+<body>
+
+    <nav>
+        <h2>Dreamspace</h2>
+    </nav>
+
+    <section>
+
+        <h1>Sign In</h1>
+
+        <form action="succes.html">
+            <label>Name</label>
+            <input type="text" name="name" id="name" placeholder="Enter your name" required>
+            <label>Email</label>
+            <input type="email" name="email" id="email" placeholder="Enter your email" required>
+            <label>Password</label>
+            <input type="password" name="password" id="password" placeholder="Enter your password" required>
+            <label>Message</label>
+            <textarea name="message" id="message" placeholder="Enter your message"></textarea>
+
+            <button type="submit">Sign In</button>
+        </form>
+    </section>
+</body>
+</html>
